@@ -1,0 +1,45 @@
+[systems/locksvc/traces_found/6173197312762998596]$ java -XX:+UseParallelGC -classpath /tmp/tla2tools16679448637133269611.jar:/tmp/CommunityModules-deps.jar1482769104159005904.jar tlc2.TLC /home/fhackett/pgo/systems/locksvc/traces_found/6173197312762998596/locksvcValidate.tla
+TLC2 Version 2.20 of Day Month 20?? (rev: 2a121da)
+Running breadth-first search Model-Checking with fp 81 and seed -8874837344256663931 with 1 worker on 32 cores with 14188MB heap and 64MB offheap memory [pid: 92722] (Linux 6.8.0-55-generic amd64, Ubuntu 21.0.6 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file /home/fhackett/pgo/systems/locksvc/traces_found/6173197312762998596/locksvcValidate.tla
+Parsing file /tmp/tlc-13797178875472963794/IOUtils.tla (jar:file:/tmp/CommunityModules-deps.jar1482769104159005904.jar!/IOUtils.tla)
+Parsing file /tmp/tlc-13797178875472963794/Naturals.tla (jar:file:/tmp/tla2tools16679448637133269611.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file /tmp/tlc-13797178875472963794/FiniteSetsExt.tla (jar:file:/tmp/CommunityModules-deps.jar1482769104159005904.jar!/FiniteSetsExt.tla)
+Parsing file /tmp/tlc-13797178875472963794/Sequences.tla (jar:file:/tmp/tla2tools16679448637133269611.jar!/tla2sany/StandardModules/Sequences.tla)
+Parsing file /tmp/tlc-13797178875472963794/TLC.tla (jar:file:/tmp/tla2tools16679448637133269611.jar!/tla2sany/StandardModules/TLC.tla)
+Parsing file /tmp/tlc-13797178875472963794/Bags.tla (jar:file:/tmp/tla2tools16679448637133269611.jar!/tla2sany/StandardModules/Bags.tla)
+Parsing file /tmp/tlc-13797178875472963794/FiniteSets.tla (jar:file:/tmp/tla2tools16679448637133269611.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file /tmp/tlc-13797178875472963794/Integers.tla (jar:file:/tmp/tla2tools16679448637133269611.jar!/tla2sany/StandardModules/Integers.tla)
+Parsing file /tmp/tlc-13797178875472963794/_TLCTrace.tla (jar:file:/tmp/tla2tools16679448637133269611.jar!/tla2sany/StandardModules/_TLCTrace.tla)
+Parsing file /tmp/tlc-13797178875472963794/Folds.tla (jar:file:/tmp/CommunityModules-deps.jar1482769104159005904.jar!/Folds.tla)
+Parsing file /tmp/tlc-13797178875472963794/Functions.tla (jar:file:/tmp/CommunityModules-deps.jar1482769104159005904.jar!/Functions.tla)
+Parsing file /home/fhackett/pgo/systems/locksvc/traces_found/6173197312762998596/locksvc.tla
+Parsing file /tmp/tlc-13797178875472963794/TLCExt.tla (jar:file:/tmp/tla2tools16679448637133269611.jar!/tla2sany/StandardModules/TLCExt.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+Semantic processing of module Integers
+Semantic processing of module IOUtils
+Semantic processing of module Folds
+Semantic processing of module Functions
+Semantic processing of module FiniteSetsExt
+Semantic processing of module Bags
+Semantic processing of module TLCExt
+Semantic processing of module _TLCTrace
+Semantic processing of module locksvc
+Semantic processing of module locksvcValidate
+Starting... (2025-03-22 08:01:44)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2025-03-22 08:01:44.
+Model checking completed. No error has been found.
+  Estimates of the probability that TLC did not check all reachable states
+  because two distinct states had the same fingerprint:
+  calculated (optimistic):  val = 1.8E-12
+12762 states generated, 3545 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 49.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 6 and the 95th percentile is 5).
+Finished in 01s at (2025-03-22 08:01:45)
+ok in 2393 milliseconds
+9.65user 0.65system 0:02.53elapsed 406%CPU (0avgtext+0avgdata 557956maxresident)k
+0inputs+18184outputs (0major+163600minor)pagefaults 0swaps

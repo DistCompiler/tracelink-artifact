@@ -1,0 +1,206 @@
+[systems/locksvc/traces_found/12611588159469363664]$ java -XX:+UseParallelGC -classpath /tmp/tla2tools12745246427415862995.jar:/tmp/CommunityModules-deps.jar18138894888734210407.jar tlc2.TLC /home/fhackett/pgo/systems/locksvc/traces_found/12611588159469363664/locksvc_tcpValidate.tla
+TLC2 Version 2.20 of Day Month 20?? (rev: 2a121da)
+Running breadth-first search Model-Checking with fp 109 and seed 4617571722745733500 with 1 worker on 32 cores with 14188MB heap and 64MB offheap memory [pid: 86830] (Linux 6.8.0-55-generic amd64, Ubuntu 21.0.6 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file /home/fhackett/pgo/systems/locksvc/traces_found/12611588159469363664/locksvc_tcpValidate.tla
+Parsing file /tmp/tlc-1084774062361649117/IOUtils.tla (jar:file:/tmp/CommunityModules-deps.jar18138894888734210407.jar!/IOUtils.tla)
+Parsing file /tmp/tlc-1084774062361649117/Naturals.tla (jar:file:/tmp/tla2tools12745246427415862995.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file /tmp/tlc-1084774062361649117/FiniteSetsExt.tla (jar:file:/tmp/CommunityModules-deps.jar18138894888734210407.jar!/FiniteSetsExt.tla)
+Parsing file /tmp/tlc-1084774062361649117/Sequences.tla (jar:file:/tmp/tla2tools12745246427415862995.jar!/tla2sany/StandardModules/Sequences.tla)
+Parsing file /tmp/tlc-1084774062361649117/TLC.tla (jar:file:/tmp/tla2tools12745246427415862995.jar!/tla2sany/StandardModules/TLC.tla)
+Parsing file /tmp/tlc-1084774062361649117/FiniteSets.tla (jar:file:/tmp/tla2tools12745246427415862995.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file /tmp/tlc-1084774062361649117/Integers.tla (jar:file:/tmp/tla2tools12745246427415862995.jar!/tla2sany/StandardModules/Integers.tla)
+Parsing file /tmp/tlc-1084774062361649117/_TLCTrace.tla (jar:file:/tmp/tla2tools12745246427415862995.jar!/tla2sany/StandardModules/_TLCTrace.tla)
+Parsing file /tmp/tlc-1084774062361649117/Folds.tla (jar:file:/tmp/CommunityModules-deps.jar18138894888734210407.jar!/Folds.tla)
+Parsing file /tmp/tlc-1084774062361649117/Functions.tla (jar:file:/tmp/CommunityModules-deps.jar18138894888734210407.jar!/Functions.tla)
+Parsing file /home/fhackett/pgo/systems/locksvc/traces_found/12611588159469363664/locksvc_tcp.tla
+Parsing file /tmp/tlc-1084774062361649117/TLCExt.tla (jar:file:/tmp/tla2tools12745246427415862995.jar!/tla2sany/StandardModules/TLCExt.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+Semantic processing of module Integers
+Semantic processing of module IOUtils
+Semantic processing of module Folds
+Semantic processing of module Functions
+Semantic processing of module FiniteSetsExt
+Semantic processing of module TLCExt
+Semantic processing of module _TLCTrace
+Semantic processing of module locksvc_tcp
+Semantic processing of module locksvc_tcpValidate
+Starting... (2025-03-22 08:02:53)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2025-03-22 08:02:54.
+Error: Invariant __progress_inv_0 is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ __action = <<>>
+/\ __clock = <<>>
+/\ hasLock = ( 0 :> FALSE @@
+  1 :> FALSE @@
+  2 :> FALSE @@
+  3 :> FALSE @@
+  4 :> FALSE @@
+  5 :> FALSE )
+/\ msg = (0 :> defaultInitValue)
+/\ network = (0 :> <<>> @@ 1 :> <<>> @@ 2 :> <<>> @@ 3 :> <<>> @@ 4 :> <<>> @@ 5 :> <<>>)
+/\ pc = ( 0 :> "serverLoop" @@
+  1 :> "acquireLock" @@
+  2 :> "acquireLock" @@
+  3 :> "acquireLock" @@
+  4 :> "acquireLock" @@
+  5 :> "acquireLock" )
+/\ q = (0 :> <<>>)
+/\ __dbg_alias = (0 :> [self |-> 0, pc |-> "serverLoop", clock |-> (0 :> 1), elems |-> <<[name |-> ".pc", indices |-> <<>>, stateName |-> "pc", tag |-> "write"]>>, isAbort |-> FALSE, startTime |-> <<1741730688, 914088216>>, endTime |-> <<1741730688, 914485229>>, depends_on |-> {}] @@ 1 :> [self |-> 1, pc |-> "acquireLock", clock |-> <<1>>, elems |-> <<>>, isAbort |-> TRUE, startTime |-> <<1741730688, 914444828>>, endTime |-> <<1741730688, 915588761>>, depends_on |-> {}] @@ 2 :> [self |-> 2, pc |-> "acquireLock", clock |-> (2 :> 1), elems |-> <<>>, isAbort |-> TRUE, startTime |-> <<1741730688, 914299655>>, endTime |-> <<1741730688, 915575444>>, depends_on |-> {}] @@ 3 :> [self |-> 3, pc |-> "acquireLock", clock |-> (3 :> 1), elems |-> <<>>, isAbort |-> TRUE, startTime |-> <<1741730688, 913953992>>, endTime |-> <<1741730688, 915707361>>, depends_on |-> {}] @@ 4 :> [self |-> 4, pc |-> "acquireLock", clock |-> (4 :> 1), elems |-> <<>>, isAbort |-> TRUE, startTime |-> <<1741730688, 914112819>>, endTime |-> <<1741730688, 915736480>>, depends_on |-> {}] @@ 5 :> [self |-> 5, pc |-> "acquireLock", clock |-> (5 :> 1), elems |-> <<[name |-> "AClient.network", indices |-> <<0>>, value |-> [type |-> 1, from |-> 5], stateName |-> "AClient_network", tag |-> "write"], [name |-> ".pc", indices |-> <<>>, stateName |-> "pc", tag |-> "write"]>>, isAbort |-> FALSE, startTime |-> <<1741730688, 913826783>>, endTime |-> <<1741730688, 917451760>>, depends_on |-> {}])
+
+State 2: <__Next line 277, col 5 to line 280, col 32 of module locksvc_tcpValidate>
+/\ __action = [ self |-> 0,
+  pc |-> "serverLoop",
+  clock |-> (0 :> 1),
+  elems |->
+      << [ name |-> ".pc",
+           indices |-> <<>>,
+           stateName |-> "pc",
+           tag |-> "write" ] >>,
+  isAbort |-> FALSE,
+  startTime |-> <<1741730688, 914088216>>,
+  endTime |-> <<1741730688, 914485229>> ]
+/\ __clock = (0 :> 1)
+/\ hasLock = ( 0 :> FALSE @@
+  1 :> FALSE @@
+  2 :> FALSE @@
+  3 :> FALSE @@
+  4 :> FALSE @@
+  5 :> FALSE )
+/\ msg = (0 :> defaultInitValue)
+/\ network = (0 :> <<>> @@ 1 :> <<>> @@ 2 :> <<>> @@ 3 :> <<>> @@ 4 :> <<>> @@ 5 :> <<>>)
+/\ pc = ( 0 :> "serverReceive" @@
+  1 :> "acquireLock" @@
+  2 :> "acquireLock" @@
+  3 :> "acquireLock" @@
+  4 :> "acquireLock" @@
+  5 :> "acquireLock" )
+/\ q = (0 :> <<>>)
+/\ __dbg_alias = (0 :> [self |-> 0, pc |-> "serverReceive", clock |-> (0 :> 2 @@ 5 :> 1), elems |-> <<[name |-> "AServer.network", indices |-> <<0>>, value |-> [type |-> 1, from |-> 5], stateName |-> "AServer_network", tag |-> "read"], [name |-> "AServer.msg", indices |-> <<>>, value |-> [type |-> 1, from |-> 5], stateName |-> "msg", tag |-> "write"], [name |-> ".pc", indices |-> <<>>, stateName |-> "pc", tag |-> "write"]>>, isAbort |-> FALSE, startTime |-> <<1741730688, 914818477>>, endTime |-> <<1741730688, 919011201>>, depends_on |-> {5}] @@ 1 :> [self |-> 1, pc |-> "acquireLock", clock |-> <<1>>, elems |-> <<>>, isAbort |-> TRUE, startTime |-> <<1741730688, 914444828>>, endTime |-> <<1741730688, 915588761>>, depends_on |-> {}] @@ 2 :> [self |-> 2, pc |-> "acquireLock", clock |-> (2 :> 1), elems |-> <<>>, isAbort |-> TRUE, startTime |-> <<1741730688, 914299655>>, endTime |-> <<1741730688, 915575444>>, depends_on |-> {}] @@ 3 :> [self |-> 3, pc |-> "acquireLock", clock |-> (3 :> 1), elems |-> <<>>, isAbort |-> TRUE, startTime |-> <<1741730688, 913953992>>, endTime |-> <<1741730688, 915707361>>, depends_on |-> {}] @@ 4 :> [self |-> 4, pc |-> "acquireLock", clock |-> (4 :> 1), elems |-> <<>>, isAbort |-> TRUE, startTime |-> <<1741730688, 914112819>>, endTime |-> <<1741730688, 915736480>>, depends_on |-> {}] @@ 5 :> [self |-> 5, pc |-> "acquireLock", clock |-> (5 :> 1), elems |-> <<[name |-> "AClient.network", indices |-> <<0>>, value |-> [type |-> 1, from |-> 5], stateName |-> "AClient_network", tag |-> "write"], [name |-> ".pc", indices |-> <<>>, stateName |-> "pc", tag |-> "write"]>>, isAbort |-> FALSE, startTime |-> <<1741730688, 913826783>>, endTime |-> <<1741730688, 917451760>>, depends_on |-> {}])
+
+State 3: <__Next line 277, col 5 to line 280, col 32 of module locksvc_tcpValidate>
+/\ __action = [ self |-> 1,
+  pc |-> "acquireLock",
+  clock |-> <<1>>,
+  elems |-> <<>>,
+  isAbort |-> TRUE,
+  startTime |-> <<1741730688, 914444828>>,
+  endTime |-> <<1741730688, 915588761>> ]
+/\ __clock = (0 :> 1 @@ 1 :> 1)
+/\ hasLock = ( 0 :> FALSE @@
+  1 :> FALSE @@
+  2 :> FALSE @@
+  3 :> FALSE @@
+  4 :> FALSE @@
+  5 :> FALSE )
+/\ msg = (0 :> defaultInitValue)
+/\ network = (0 :> <<>> @@ 1 :> <<>> @@ 2 :> <<>> @@ 3 :> <<>> @@ 4 :> <<>> @@ 5 :> <<>>)
+/\ pc = ( 0 :> "serverReceive" @@
+  1 :> "acquireLock" @@
+  2 :> "acquireLock" @@
+  3 :> "acquireLock" @@
+  4 :> "acquireLock" @@
+  5 :> "acquireLock" )
+/\ q = (0 :> <<>>)
+/\ __dbg_alias = (0 :> [self |-> 0, pc |-> "serverReceive", clock |-> (0 :> 2 @@ 5 :> 1), elems |-> <<[name |-> "AServer.network", indices |-> <<0>>, value |-> [type |-> 1, from |-> 5], stateName |-> "AServer_network", tag |-> "read"], [name |-> "AServer.msg", indices |-> <<>>, value |-> [type |-> 1, from |-> 5], stateName |-> "msg", tag |-> "write"], [name |-> ".pc", indices |-> <<>>, stateName |-> "pc", tag |-> "write"]>>, isAbort |-> FALSE, startTime |-> <<1741730688, 914818477>>, endTime |-> <<1741730688, 919011201>>, depends_on |-> {5}] @@ 1 :> [self |-> 1, pc |-> "acquireLock", clock |-> <<2>>, elems |-> <<[name |-> "AClient.network", indices |-> <<0>>, value |-> [type |-> 1, from |-> 1], stateName |-> "AClient_network", tag |-> "write"], [name |-> ".pc", indices |-> <<>>, stateName |-> "pc", tag |-> "write"]>>, isAbort |-> FALSE, startTime |-> <<1741730688, 915695867>>, endTime |-> <<1741730688, 918643093>>, depends_on |-> {}] @@ 2 :> [self |-> 2, pc |-> "acquireLock", clock |-> (2 :> 1), elems |-> <<>>, isAbort |-> TRUE, startTime |-> <<1741730688, 914299655>>, endTime |-> <<1741730688, 915575444>>, depends_on |-> {}] @@ 3 :> [self |-> 3, pc |-> "acquireLock", clock |-> (3 :> 1), elems |-> <<>>, isAbort |-> TRUE, startTime |-> <<1741730688, 913953992>>, endTime |-> <<1741730688, 915707361>>, depends_on |-> {}] @@ 4 :> [self |-> 4, pc |-> "acquireLock", clock |-> (4 :> 1), elems |-> <<>>, isAbort |-> TRUE, startTime |-> <<1741730688, 914112819>>, endTime |-> <<1741730688, 915736480>>, depends_on |-> {}] @@ 5 :> [self |-> 5, pc |-> "acquireLock", clock |-> (5 :> 1), elems |-> <<[name |-> "AClient.network", indices |-> <<0>>, value |-> [type |-> 1, from |-> 5], stateName |-> "AClient_network", tag |-> "write"], [name |-> ".pc", indices |-> <<>>, stateName |-> "pc", tag |-> "write"]>>, isAbort |-> FALSE, startTime |-> <<1741730688, 913826783>>, endTime |-> <<1741730688, 917451760>>, depends_on |-> {}])
+
+State 4: <__Next line 277, col 5 to line 280, col 32 of module locksvc_tcpValidate>
+/\ __action = [ self |-> 1,
+  pc |-> "acquireLock",
+  clock |-> <<2>>,
+  elems |->
+      << [ name |-> "AClient.network",
+           indices |-> <<0>>,
+           value |-> [type |-> 1, from |-> 1],
+           stateName |-> "AClient_network",
+           tag |-> "write" ],
+         [ name |-> ".pc",
+           indices |-> <<>>,
+           stateName |-> "pc",
+           tag |-> "write" ] >>,
+  isAbort |-> FALSE,
+  startTime |-> <<1741730688, 915695867>>,
+  endTime |-> <<1741730688, 918643093>> ]
+/\ __clock = (0 :> 1 @@ 1 :> 2)
+/\ hasLock = ( 0 :> FALSE @@
+  1 :> FALSE @@
+  2 :> FALSE @@
+  3 :> FALSE @@
+  4 :> FALSE @@
+  5 :> FALSE )
+/\ msg = (0 :> defaultInitValue)
+/\ network = ( 0 :> <<[type |-> 1, from |-> 1]>> @@
+  1 :> <<>> @@
+  2 :> <<>> @@
+  3 :> <<>> @@
+  4 :> <<>> @@
+  5 :> <<>> )
+/\ pc = ( 0 :> "serverReceive" @@
+  1 :> "criticalSection" @@
+  2 :> "acquireLock" @@
+  3 :> "acquireLock" @@
+  4 :> "acquireLock" @@
+  5 :> "acquireLock" )
+/\ q = (0 :> <<>>)
+/\ __dbg_alias = (0 :> [self |-> 0, pc |-> "serverReceive", clock |-> (0 :> 2 @@ 5 :> 1), elems |-> <<[name |-> "AServer.network", indices |-> <<0>>, value |-> [type |-> 1, from |-> 5], stateName |-> "AServer_network", tag |-> "read"], [name |-> "AServer.msg", indices |-> <<>>, value |-> [type |-> 1, from |-> 5], stateName |-> "msg", tag |-> "write"], [name |-> ".pc", indices |-> <<>>, stateName |-> "pc", tag |-> "write"]>>, isAbort |-> FALSE, startTime |-> <<1741730688, 914818477>>, endTime |-> <<1741730688, 919011201>>, depends_on |-> {5}] @@ 1 :> [self |-> 1, pc |-> "criticalSection", clock |-> (0 :> 24 @@ 1 :> 3 @@ 2 :> 4 @@ 3 :> 4 @@ 4 :> 2 @@ 5 :> 3), elems |-> <<[name |-> "AClient.network", indices |-> <<1>>, value |-> 3, stateName |-> "AClient_network", tag |-> "read"], [name |-> "AClient.hasLock", indices |-> <<1>>, value |-> TRUE, stateName |-> "hasLock", tag |-> "write"], [name |-> ".pc", indices |-> <<>>, stateName |-> "pc", tag |-> "write"]>>, isAbort |-> FALSE, startTime |-> <<1741730688, 918745251>>, endTime |-> <<1741730689, 9079281>>, depends_on |-> {0, 2, 3, 4, 5}] @@ 2 :> [self |-> 2, pc |-> "acquireLock", clock |-> (2 :> 1), elems |-> <<>>, isAbort |-> TRUE, startTime |-> <<1741730688, 914299655>>, endTime |-> <<1741730688, 915575444>>, depends_on |-> {}] @@ 3 :> [self |-> 3, pc |-> "acquireLock", clock |-> (3 :> 1), elems |-> <<>>, isAbort |-> TRUE, startTime |-> <<1741730688, 913953992>>, endTime |-> <<1741730688, 915707361>>, depends_on |-> {}] @@ 4 :> [self |-> 4, pc |-> "acquireLock", clock |-> (4 :> 1), elems |-> <<>>, isAbort |-> TRUE, startTime |-> <<1741730688, 914112819>>, endTime |-> <<1741730688, 915736480>>, depends_on |-> {}] @@ 5 :> [self |-> 5, pc |-> "acquireLock", clock |-> (5 :> 1), elems |-> <<[name |-> "AClient.network", indices |-> <<0>>, value |-> [type |-> 1, from |-> 5], stateName |-> "AClient_network", tag |-> "write"], [name |-> ".pc", indices |-> <<>>, stateName |-> "pc", tag |-> "write"]>>, isAbort |-> FALSE, startTime |-> <<1741730688, 913826783>>, endTime |-> <<1741730688, 917451760>>, depends_on |-> {}])
+
+State 5: <__Next line 277, col 5 to line 280, col 32 of module locksvc_tcpValidate>
+/\ __action = [ self |-> 5,
+  pc |-> "acquireLock",
+  clock |-> (5 :> 1),
+  elems |->
+      << [ name |-> "AClient.network",
+           indices |-> <<0>>,
+           value |-> [type |-> 1, from |-> 5],
+           stateName |-> "AClient_network",
+           tag |-> "write" ],
+         [ name |-> ".pc",
+           indices |-> <<>>,
+           stateName |-> "pc",
+           tag |-> "write" ] >>,
+  isAbort |-> FALSE,
+  startTime |-> <<1741730688, 913826783>>,
+  endTime |-> <<1741730688, 917451760>> ]
+/\ __clock = (0 :> 1 @@ 1 :> 2 @@ 5 :> 1)
+/\ hasLock = ( 0 :> FALSE @@
+  1 :> FALSE @@
+  2 :> FALSE @@
+  3 :> FALSE @@
+  4 :> FALSE @@
+  5 :> FALSE )
+/\ msg = (0 :> defaultInitValue)
+/\ network = ( 0 :> <<[type |-> 1, from |-> 1], [type |-> 1, from |-> 5]>> @@
+  1 :> <<>> @@
+  2 :> <<>> @@
+  3 :> <<>> @@
+  4 :> <<>> @@
+  5 :> <<>> )
+/\ pc = ( 0 :> "serverReceive" @@
+  1 :> "criticalSection" @@
+  2 :> "acquireLock" @@
+  3 :> "acquireLock" @@
+  4 :> "acquireLock" @@
+  5 :> "criticalSection" )
+/\ q = (0 :> <<>>)
+/\ __dbg_alias = (0 :> [self |-> 0, pc |-> "serverReceive", clock |-> (0 :> 2 @@ 5 :> 1), elems |-> <<[name |-> "AServer.network", indices |-> <<0>>, value |-> [type |-> 1, from |-> 5], stateName |-> "AServer_network", tag |-> "read"], [name |-> "AServer.msg", indices |-> <<>>, value |-> [type |-> 1, from |-> 5], stateName |-> "msg", tag |-> "write"], [name |-> ".pc", indices |-> <<>>, stateName |-> "pc", tag |-> "write"]>>, isAbort |-> FALSE, startTime |-> <<1741730688, 914818477>>, endTime |-> <<1741730688, 919011201>>, depends_on |-> {}] @@ 1 :> [self |-> 1, pc |-> "criticalSection", clock |-> (0 :> 24 @@ 1 :> 3 @@ 2 :> 4 @@ 3 :> 4 @@ 4 :> 2 @@ 5 :> 3), elems |-> <<[name |-> "AClient.network", indices |-> <<1>>, value |-> 3, stateName |-> "AClient_network", tag |-> "read"], [name |-> "AClient.hasLock", indices |-> <<1>>, value |-> TRUE, stateName |-> "hasLock", tag |-> "write"], [name |-> ".pc", indices |-> <<>>, stateName |-> "pc", tag |-> "write"]>>, isAbort |-> FALSE, startTime |-> <<1741730688, 918745251>>, endTime |-> <<1741730689, 9079281>>, depends_on |-> {0, 2, 3, 4, 5}] @@ 2 :> [self |-> 2, pc |-> "acquireLock", clock |-> (2 :> 1), elems |-> <<>>, isAbort |-> TRUE, startTime |-> <<1741730688, 914299655>>, endTime |-> <<1741730688, 915575444>>, depends_on |-> {}] @@ 3 :> [self |-> 3, pc |-> "acquireLock", clock |-> (3 :> 1), elems |-> <<>>, isAbort |-> TRUE, startTime |-> <<1741730688, 913953992>>, endTime |-> <<1741730688, 915707361>>, depends_on |-> {}] @@ 4 :> [self |-> 4, pc |-> "acquireLock", clock |-> (4 :> 1), elems |-> <<>>, isAbort |-> TRUE, startTime |-> <<1741730688, 914112819>>, endTime |-> <<1741730688, 915736480>>, depends_on |-> {}] @@ 5 :> [self |-> 5, pc |-> "criticalSection", clock |-> (0 :> 3 @@ 5 :> 2), elems |-> <<[name |-> "AClient.network", indices |-> <<5>>, value |-> 3, stateName |-> "AClient_network", tag |-> "read"], [name |-> "AClient.hasLock", indices |-> <<5>>, value |-> TRUE, stateName |-> "hasLock", tag |-> "write"], [name |-> ".pc", indices |-> <<>>, stateName |-> "pc", tag |-> "write"]>>, isAbort |-> FALSE, startTime |-> <<1741730688, 917724580>>, endTime |-> <<1741730688, 924808463>>, depends_on |-> {0}])
+
+229 states generated, 146 distinct states found, 103 states left on queue.
+The depth of the complete state graph search is 5.
+Finished in 00s at (2025-03-22 08:02:54)
+Trace exploration spec path: /home/fhackett/pgo/systems/locksvc/traces_found/12611588159469363664/locksvc_tcpValidate_TTrace_1742630573.tla
+Exception in thread "main" os.SubprocessException: Result of java…: 12
+
+	at os.SubprocessException$.apply(Model.scala:211)
+	at os.proc.call(ProcessOps.scala:230)
+	at pgo.util.TLC$.runToolbox(TLC.scala:41)
+	at pgo.util.TLC$.runTLC(TLC.scala:56)
+	at pgo.PGo$.run(PGo.scala:480)
+	at pgo.PGo$.main(PGo.scala:511)
+	at pgo.PGo.main(PGo.scala)
+Command exited with non-zero status 1
+5.80user 0.40system 0:01.54elapsed 401%CPU (0avgtext+0avgdata 291408maxresident)k
+0inputs+18096outputs (0major+95059minor)pagefaults 0swaps

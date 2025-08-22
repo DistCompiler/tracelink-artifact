@@ -1,0 +1,7 @@
+services:
+  tracelink-artifact:
+    build: ./.devcontainer
+    volumes:
+      - ./:/workspaces/ubuntu
+    working_dir: /workspaces/ubuntu
+    entrypoint: bash

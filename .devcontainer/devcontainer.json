@@ -1,0 +1,18 @@
+{
+	"name": "PGo",
+	"build": {
+		"dockerfile": "Dockerfile"
+	},
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"scalameta.metals",
+				"github.vscode-github-actions",
+				"scala-lang.scala",
+				"tlaplus.vscode-ide",
+				"ms-azuretools.vscode-docker"
+			]
+		}
+	},
+	"postCreateCommand": "scala-cli clean ."
+}
